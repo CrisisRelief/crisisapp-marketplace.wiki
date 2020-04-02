@@ -26,7 +26,7 @@ This applies to requests that don't come through via the Web Forms. Requests and
 
 One of the main dependencies for this approach is the need for labelled datasets. In the absence of labelled datasets, one could manually annotate or label but this can be done if there is already available a decent sized dataset (100s of requests/offers across each cataegory). To circumvent this problem, we can use either of the following techniques:
 
-![Text Categorization Approaches](Doc_Matching.png)
+![Text Categorization Approaches](https://github.com/supertramped/crisisapp-marketplace/raw/master/Doc_Matching.png)
 
 ##### 1. Document Similarity techniques based on sentence representations and word embeddings
 These work best if the size of the documents that need to be matched are large enough. Documents which are smaller such as tweets, FB posts may not necessarily be the right candidates. The content(volume) of the documents are rather small when compared to a news article or a blog post. Nevertheless the following techniques were evaluated
